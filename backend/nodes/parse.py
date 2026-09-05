@@ -1,6 +1,6 @@
 from datetime import date
-from state import TripState
-from utils.llm import call_llm, parse_json_response
+from backend.state import TripState
+from backend.utils.llm import call_llm, parse_json_response
 
 
 PARSE_PROMPT_TEMPLATE = """Extract trip-planning details from the user's message below.

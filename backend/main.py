@@ -2,6 +2,7 @@
 
 from typing import Any
 from uuid import uuid4
+from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
 from fastapi.concurrency import run_in_threadpool
@@ -12,10 +13,10 @@ from dotenv import load_dotenv
 
 # Match the existing CLI behaviour so keys in the repository's .env are
 # available before any LLM/search client is imported through graph.py.
-load_dotenv()
+load_dotenv(Path(__file__).with_name(".env"))
 
-from graph import graph
-from state import new_trip_state
+from backend.graph import graph
+from backend.state import new_trip_state
 
 
 app = FastAPI(title="Trip Planner API", version="1.0.0")

@@ -1,7 +1,7 @@
-from state import TripState
-from utils.serpapi_client import get_airport_code
-from utils.geocoding import geocode
-from utils.llm import call_llm, parse_json_response
+from backend.state import TripState
+from backend.utils.serpapi_client import get_airport_code
+from backend.utils.geocoding import geocode
+from backend.utils.llm import call_llm, parse_json_response
 
 
 AIRPORT_FALLBACK_PROMPT = """What is the primary IATA airport code for {city}?

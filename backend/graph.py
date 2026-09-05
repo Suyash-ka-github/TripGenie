@@ -7,23 +7,23 @@ use the same checkpointer and interrupt behaviour.
 from langgraph.checkpoint.memory import MemorySaver
 from langgraph.graph import END, StateGraph
 
-from nodes.finalize import finalize_node
-from nodes.itinerary import plan_itinerary_node
-from nodes.parse import parse_node
-from nodes.resolve import resolve_node
-from nodes.search_dispatch import (
+from backend.nodes.finalize import finalize_node
+from backend.nodes.itinerary import plan_itinerary_node
+from backend.nodes.parse import parse_node
+from backend.nodes.resolve import resolve_node
+from backend.nodes.search_dispatch import (
     build_availability_notes,
     search_attractions_node,
     search_flights_node,
     search_hotels_node,
     search_weather_node,
 )
-from nodes.validate import (
+from backend.nodes.validate import (
     check_date_range_node,
     check_dates_node,
     check_destination_node,
 )
-from state import TripState
+from backend.state import TripState
 
 
 builder = StateGraph(TripState)

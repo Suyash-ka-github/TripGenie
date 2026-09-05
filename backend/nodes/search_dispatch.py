@@ -1,9 +1,9 @@
-from state import TripState, SearchResult
-from utils.serpapi_client import (
+from backend.state import TripState, SearchResult
+from backend.utils.serpapi_client import (
     search_hotels, search_attractions, search_flights,
     HOTEL_BUDGET_SHARE, FLIGHT_BUDGET_SHARE,
 )
-from utils.weather_client import get_weather_plan
+from backend.utils.weather_client import get_weather_plan
 
 
 def search_flights_node(state: TripState) -> dict:

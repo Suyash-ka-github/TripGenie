@@ -1,5 +1,5 @@
-from state import TripState
-from utils.llm import call_llm, parse_json_response
+from backend.state import TripState
+from backend.utils.llm import call_llm, parse_json_response
 
 
 HOTEL_SELECTION_PROMPT = """Pick the single best hotel for this traveler from the options below.

@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta
-from state import TripState, DaySchedule
-from utils.llm import call_llm, parse_json_response
+from backend.state import TripState, DaySchedule
+from backend.utils.llm import call_llm, parse_json_response
 
 
 ITINERARY_PROMPT = """Plan a complete {duration_days}-day trip to {destination}.
