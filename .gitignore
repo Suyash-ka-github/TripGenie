@@ -1,0 +1,47 @@
+# Python virtual environments and bytecode
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables, API keys, and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python tooling and test output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Local databases and application logs
+*.sqlite3
+*.db
+*.log
+
+# React / Vite dependencies, caches, and production build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+node_modules/
+dist/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Local Codex / development-tool artifacts
+.cph/
